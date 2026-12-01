@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-28T21:03:10.790Z",
+  "updatedAt": "2026-12-01T02:37:00.645Z",
   "counts": {
     "packet-analysis": 0,
     "hex-wasm": 0,
@@ -18,7 +18,7 @@
     "jupyter": 7,
     "python-ide": 2,
     "powershell-ide": 3,
-    "web-adb": 28,
+    "web-adb": 29,
     "photo-editor": 20,
     "broadcast": 28,
     "drawio": 2,
