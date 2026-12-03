@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-02T17:35:49.009Z",
+  "updatedAt": "2026-12-03T19:40:51.270Z",
   "counts": {
     "packet-analysis": 0,
     "hex-wasm": 0,
@@ -13,7 +13,7 @@
     "anki": 12,
     "qr-transfer": 31,
     "browser-fingerprint": 5,
-    "remote": 12,
+    "remote": 13,
     "yt-dlp": 99,
     "jupyter": 7,
     "python-ide": 2,
