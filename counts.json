@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-07T23:52:57.024Z",
+  "updatedAt": "2026-12-10T14:36:17.809Z",
   "counts": {
     "packet-analysis": 0,
     "hex-wasm": 0,
@@ -42,7 +42,7 @@
     "media-player": 9,
     "windows-errors": 1,
     "system-commands": 2,
-    "webvm": 7,
+    "webvm": 8,
     "subnet": 3,
     "ip-batch": 0,
     "mac": 0,
