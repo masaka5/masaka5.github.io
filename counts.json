@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T16:06:31.336Z",
+  "updatedAt": "2026-12-16T23:07:38.368Z",
   "counts": {
     "packet-analysis": 0,
     "hex-wasm": 0,
@@ -1135,7 +1135,7 @@
     "image-watermark": 2,
     "resume-builder": 1,
     "id-photo": 32,
-    "windows-policy": 6,
+    "windows-policy": 7,
     "winget-generator": 7,
     "doccloak": 0,
     "netsim": 18,
